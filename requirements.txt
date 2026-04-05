@@ -1,0 +1,70 @@
+# ============================================
+# LeadGen SaaS - Python Dependencies
+# ============================================
+
+# Web Framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.17
+
+# HTTP Clients
+httpx==0.27.2
+aiohttp==3.11.2
+requests==2.32.3
+
+# Database
+supabase==2.10.0
+postgrest==0.19.0
+
+# Task Queue
+celery==5.4.0
+redis==5.2.0
+
+# Data Processing
+pandas==2.2.3
+numpy==2.1.3
+pydantic==2.9.2
+pydantic-settings==2.6.1
+
+# AI/ML
+openai==1.54.4
+langchain==0.3.7
+langchain-openai==0.2.8
+
+# Scraping
+beautifulsoup4==4.12.3
+lxml==5.3.0
+serpapi==0.1.5
+google-search-results==2.4.2
+firecrawl-py==1.5.0
+
+# Utilities
+python-dotenv==1.0.1
+email-validator==2.2.0
+phonenumbers==8.13.49
+tenacity==9.0.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.0
+
+# Logging & Monitoring
+structlog==24.4.0
+prometheus-client==0.21.0
+
+# Testing
+pytest==8.3.3
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+httpx==0.27.2
+
+# Frontend (Streamlit)
+streamlit==1.40.1
+streamlit-authenticator==0.4.1
+stqdm==0.0.5
+plotly==5.24.1
+
+# Development
+black==24.10.0
+isort==5.13.2
+flake8==7.1.1
+mypy==1.13.0
